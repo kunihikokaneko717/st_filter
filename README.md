@@ -1,4 +1,4 @@
-\# Streamlit を用いてメッセージ表示
+\# Streamlit を用いてガウシアンフィルタ
 
 
 
@@ -14,5 +14,5 @@
 
 
 
-\[メッセージ表示](https://https://stfilter-npbcihwsx9cgkya4mbflsh.streamlit.app/)
+\[ガウシアンフィルタ](https://stfilter-npbcihwsx9cgkya4mbflsh.streamlit.app/)
 
